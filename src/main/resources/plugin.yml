@@ -1,0 +1,4 @@
+name: LegendAfk
+version: '1.0-SNAPSHOT'
+main: org.example.wleku.legendAfk.LegendAfk
+api-version: '1.21'
