@@ -1,0 +1,10 @@
+## Config LegendAFK @wleku 2025
+
+isAfk: "Changed status : AFK"
+notAfk: "Changed status : Is online"
+enableMessage: true
+
+moveAFK: true # If player is not moving
+interactAFK: true # If player is not interactived
+
+debug: true
